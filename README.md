@@ -1,4 +1,4 @@
-# Detecting LLM-Generated Korean Text through Linguistic Feature Analysis (ACL 2025 Main)
+# Detecting LLM-Generated Korean Text through Linguistic Feature Analysis (ACL 2025 Main Conference)
 
 [**📖 Paper**](https://aclanthology.org/2025.acl-long.1030/)
 
